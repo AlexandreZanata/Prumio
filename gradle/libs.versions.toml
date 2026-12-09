@@ -6,9 +6,9 @@
 
 [versions]
 # Toolchain
-agp = "9.5.1"
-compose-multiplatform = "1.12.2"
-kotlin = "2.4.21"
+agp = "9.5.3"
+compose-multiplatform = "1.13.0"
+kotlin = "2.5.0"
 
 # Android SDK levels and JVM bytecode target
 android-compileSdk = "37"
@@ -17,7 +17,7 @@ android-targetSdk = "36"
 jvm-target = "17"
 
 # Compose Multiplatform artifacts with independent versioning
-compose-material3 = "1.9.0"
+compose-material3 = "1.13.0"
 
 # Libraries
 androidx-activity = "1.13.0"
